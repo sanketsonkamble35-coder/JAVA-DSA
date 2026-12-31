@@ -1,8 +1,10 @@
+import java.util.*;
 public class leet_228 {
-    
-}
-class Solution {
-    public List<String> summaryRanges(int[] nums) {
+    public static void main(String[] args) {
+        int[] arr={0,1,2,4,5,7};
+        System.out.println(summaryRanges(arr));
+    }
+    static List<String> summaryRanges(int[] nums) {
         List<String> ans=new ArrayList<>();
         int start=0;
         for (int s=0;s<nums.length;s++){
